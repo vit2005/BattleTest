@@ -1,0 +1,8 @@
+# Heavy or reproducible files stay on disk only
+.venv/
+__pycache__/
+work/
+models/
+clips/
+out/*
+!out/vidlunnia_teaser_1080p.mp4
